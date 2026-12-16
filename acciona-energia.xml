@@ -5,8 +5,15 @@
     <link>https://www.acciona-energia.com/es/actualidad/noticias</link>
     <description>Últimas noticias publicadas por ACCIONA Energía</description>
     <language>es</language>
-    <lastBuildDate>Sun, 06 Dec 2026 15:46:21 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 17:22:41 +0000</lastBuildDate>
     <ns0:link href="https://www.acciona-energia.com/es/actualidad/noticias" rel="self" type="application/rss+xml" />
+    <item>
+      <title>ACCIONA Energía amplía su infraestructura de recarga en ocho de sus estaciones</title>
+      <link>https://www.acciona-energia.com/es/actualidad/noticias/acciona-energia-amplia-infraestructura-recarga-ocho-estaciones</link>
+      <description>ACCIONA Energía llevará a cabo la ampliación y modernización de ocho estaciones de recarga de vehícu...</description>
+      <guid isPermaLink="true">https://www.acciona-energia.com/es/actualidad/noticias/acciona-energia-amplia-infraestructura-recarga-ocho-estaciones</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>ACCIONA Energía suministrará electricidad a universidades y centros de investigación de Cataluña y Madrid</title>
       <link>https://www.acciona-energia.com/es/actualidad/noticias/acciona-energia-suministrara-electricidad-universidades-centros-investigacion-cataluna-madrid</link>
@@ -349,13 +356,6 @@
       <description>La estratégica ubicación de Garbera consolidan a este centro como un punto clave para la movilidad e...</description>
       <guid isPermaLink="true">https://www.acciona-energia.com/es/actualidad/noticias/acciona-energia-urw-completan-mayor-estacion-carga-coches-electricos-guipuzcoa</guid>
       <pubDate>Mon, 07 Apr 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>ACCIONA Energía pone en marcha los primeros cargadores V2G para la flota de IKEA en España</title>
-      <link>https://www.acciona-energia.com/es/actualidad/noticias/acciona-energia-primeros-cargadores-v2g-flota-ikea-espana</link>
-      <description>ACCIONA Energía ha finalizado las pruebas de puesta en marcha de tres estaciones de recarga con tecn...</description>
-      <guid isPermaLink="true">https://www.acciona-energia.com/es/actualidad/noticias/acciona-energia-primeros-cargadores-v2g-flota-ikea-espana</guid>
-      <pubDate>Mon, 31 Mar 2025 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
