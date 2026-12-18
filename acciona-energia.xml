@@ -5,8 +5,15 @@
     <link>https://www.acciona-energia.com/es/actualidad/noticias</link>
     <description>Últimas noticias publicadas por ACCIONA Energía</description>
     <language>es</language>
-    <lastBuildDate>Thu, 17 Dec 2026 13:22:49 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 12:57:34 +0000</lastBuildDate>
     <ns0:link href="https://www.acciona-energia.com/es/actualidad/noticias" rel="self" type="application/rss+xml" />
+    <item>
+      <title>ACCIONA y ACCIONA Energía acuerdan fusionarse para reforzar capacidad de inversión y simplificar estructura societaria</title>
+      <link>https://www.acciona-energia.com/es/actualidad/noticias/acciona-y-acciona-energia-acuerdan-fusionarse</link>
+      <description>Los consejos de administración de ACCIONA y de ACCIONA Energía han comunicado hoy a la Comisión Naci...</description>
+      <guid isPermaLink="true">https://www.acciona-energia.com/es/actualidad/noticias/acciona-y-acciona-energia-acuerdan-fusionarse</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>ACCIONA Energía amplía su infraestructura de recarga en ocho de sus estaciones</title>
       <link>https://www.acciona-energia.com/es/actualidad/noticias/acciona-energia-amplia-infraestructura-recarga-ocho-estaciones</link>
@@ -349,13 +356,6 @@
       <description>Forty Mile está formado por 49 aerogeneradores Nordex, cada uno con una capacidad de 5,7MW y una alt...</description>
       <guid isPermaLink="true">https://www.acciona-energia.com/es/actualidad/noticias/acciona-energia-forty-mile-mayor-parque-eolico-norteamerica</guid>
       <pubDate>Tue, 27 May 2025 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>ACCIONA Energía y URW completan la mayor estación de carga para coches eléctricos de Guipúzcoa</title>
-      <link>https://www.acciona-energia.com/es/actualidad/noticias/acciona-energia-urw-completan-mayor-estacion-carga-coches-electricos-guipuzcoa</link>
-      <description>La estratégica ubicación de Garbera consolidan a este centro como un punto clave para la movilidad e...</description>
-      <guid isPermaLink="true">https://www.acciona-energia.com/es/actualidad/noticias/acciona-energia-urw-completan-mayor-estacion-carga-coches-electricos-guipuzcoa</guid>
-      <pubDate>Mon, 07 Apr 2025 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
